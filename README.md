@@ -7,6 +7,8 @@
 
 **Taiwan-qualified attorney · UC Berkeley Master of Laws (2026)**
 
+On my own time, I write a [bilingual checklist series](https://github.com/ingridkuo/legal-workflow-lab/tree/main/09_supplier_compliance) for Taiwanese suppliers setting up in the United States. The checklists are free to reuse, and the first issue is planned for January 15, 2027.
+
 At Lawsnote, a legal AI startup, I translated an enterprise client's NDA standards into rules engineers built into an AI contract-review product. As sole in-house counsel at a construction contractor, I built the review and approval process for about 50 contracts a month and followed signed agreements through acceptance and payment.
 
 Eligible to apply for in-house counsel registration in New York, Arizona, Washington, and other U.S. jurisdictions.
