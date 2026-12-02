@@ -36,4 +36,4 @@ The executed examples have 30 migration tests and 29 knowledge-gate tests. The r
 
 ## Subcontract administration
 
-The [construction workflow](https://github.com/ingridkuo/legal-workflow-lab/tree/main/07_construction_workflow) includes a Python approval engine, 38 tests, an Excel tracker and a workflow specification. It separates approval from signature authority, blocks requester self-approval, checks documents before signature and tracks guarantees after execution. A companion issues list compares AIA A201-2017 with Taiwan PCC model terms from an owner-side perspective.
+The [construction workflow](https://github.com/ingrid-kao/legal-workflow-lab/tree/main/07_construction_workflow) includes a Python approval engine, 38 tests, an Excel tracker and a workflow specification. It separates approval from signature authority, blocks requester self-approval, checks documents before signature and tracks guarantees after execution. A companion issues list compares AIA A201-2017 with Taiwan PCC model terms from an owner-side perspective.
