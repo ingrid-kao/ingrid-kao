@@ -11,7 +11,7 @@ At Lawsnote, a legal AI startup, I translated an enterprise client's NDA standar
 
 Eligible to apply for in-house counsel registration in New York, Arizona, Washington, and other U.S. jurisdictions.
 
-[Portfolio](https://ingridkao.netlify.app/) · [Six-page work samples (PDF)](docs/Ingrid_Kao_Work_Samples.pdf) · [LinkedIn](https://www.linkedin.com/in/ingrid-kao-1702aa26b/) · [Email](mailto:kuoingrid0118@gmail.com)
+[Portfolio](https://ingridkao.com/) · [Six-page work samples (PDF)](docs/Ingrid_Kao_Work_Samples.pdf) · [LinkedIn](https://www.linkedin.com/in/ingrid-kao-1702aa26b/) · [Email](mailto:kuoingrid0118@gmail.com)
 
 ## Selected work
 
@@ -19,13 +19,13 @@ Eligible to apply for in-house counsel registration in New York, Arizona, Washin
 
 A fictional NDA accepts unlimited liability in one section and tells the reviewer to approve it in another. In my independent Lab, you can read both clauses, inspect the saved findings and see who needs to act.
 
-[Walk through the NDA review](https://ingridkao.netlify.app/lab/01_ai_review/replay.html) · [Read the evaluation method (PDF)](docs/AI_Contract_Review_Method.pdf)
+[Walk through the NDA review](https://ingridkao.com/lab/01_ai_review/replay.html) · [Read the evaluation method (PDF)](docs/AI_Contract_Review_Method.pdf)
 
 ### [Contract operations and data quality](work/contract-operations.md)
 
 At Lawsnote, I validated a migration of more than 10,000 contract records. A separate eight-record example shows why matching the total is only the first check: five records needed correction, including two that had been given the same destination ID.
 
-[Compare the two migration reports](https://ingridkao.netlify.app/lab/05_solution_delivery/)
+[Compare the two migration reports](https://ingridkao.com/lab/05_solution_delivery/)
 
 ### [Commercial contract judgment](work/commercial-contracts.md)
 
@@ -37,7 +37,7 @@ A cross-border technology license stalled over who would own future improvements
 
 For an Ironclad client implementation, I worked on launch forms, templates and conditional approvals. My contract platform experience also includes DocuSign CLM.
 
-[Read the Ironclad implementation case](https://ingridkao.netlify.app/samples/Ingrid_Kao_Ironclad_Implementation_Case.pdf)
+[Read the Ironclad implementation case](https://ingridkao.com/samples/Ingrid_Kao_Ironclad_Implementation_Case.pdf)
 
 ## More about my work
 
@@ -45,7 +45,7 @@ My [Legal Workflow Lab](https://github.com/ingrid-kao/legal-workflow-lab) holds 
 
 On my own time, I write a [bilingual checklist series](https://github.com/ingrid-kao/legal-workflow-lab/tree/main/09_supplier_compliance) for Taiwanese suppliers setting up in the United States. The checklists are free to reuse, and the first issue is planned for January 15, 2027.
 
-[All work](https://ingridkao.netlify.app/work/) · [Publications](https://ingridkao.netlify.app/publications/)
+[All work](https://ingridkao.com/work/) · [Publications](https://ingridkao.com/publications/)
 
 Outside work: hiking, piano and calligraphy.
 
