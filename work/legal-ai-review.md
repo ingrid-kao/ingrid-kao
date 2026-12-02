@@ -46,4 +46,4 @@ The package also includes a pinned SALI crosswalk for 15 rule types and all 16 h
 
 ## Controlled API study
 
-The [source repository](https://github.com/ingridkuo/legal-workflow-lab) includes a separate runner for 45 individually logged API requests. The protocol and offline tests are prepared; live API execution and performance results are not yet included. This is distinct from the completed agent-batch reviews above.
+The [source repository](https://github.com/ingrid-kao/legal-workflow-lab) includes a separate runner for 45 individually logged API requests. The protocol and offline tests are prepared; live API execution and performance results are not yet included. This is distinct from the completed agent-batch reviews above.

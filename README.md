@@ -41,9 +41,9 @@ For an Ironclad client implementation, I worked on launch forms, templates and c
 
 ## More about my work
 
-My [Legal Workflow Lab](https://github.com/ingridkuo/legal-workflow-lab) holds the source files, saved results and tests, in Python and JavaScript, with SQLite, Excel and XML/JSON examples.
+My [Legal Workflow Lab](https://github.com/ingrid-kao/legal-workflow-lab) holds the source files, saved results and tests, in Python and JavaScript, with SQLite, Excel and XML/JSON examples.
 
-On my own time, I write a [bilingual checklist series](https://github.com/ingridkuo/legal-workflow-lab/tree/main/09_supplier_compliance) for Taiwanese suppliers setting up in the United States. The checklists are free to reuse, and the first issue is planned for January 15, 2027.
+On my own time, I write a [bilingual checklist series](https://github.com/ingrid-kao/legal-workflow-lab/tree/main/09_supplier_compliance) for Taiwanese suppliers setting up in the United States. The checklists are free to reuse, and the first issue is planned for January 15, 2027.
 
 [All work](https://ingridkao.netlify.app/work/) · [Publications](https://ingridkao.netlify.app/publications/)
 
