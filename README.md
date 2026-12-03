@@ -1,17 +1,21 @@
+<a href="https://ingridkao.com/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
   <img src="assets/header-light.png" alt="Ingrid Kao 高英瑋律師, with her seal. A lawyer who asks how things actually work, with should struck through and actually written in. Taiwan-qualified attorney, 2020. UC Berkeley Master of Laws. Beside it, Exhibit A: five prints, one for each area of her work, with a Taiwan blue magpie on its corner." width="960">
 </picture>
+</a>
 
-# Ingrid Kao
+# Ingrid Kao (Ying-Wei Kao · 高英瑋)
 
 **Taiwan-qualified attorney · UC Berkeley Master of Laws (2026)**
+
+[See how I turned three NDA clauses into review rules →](https://ingridkao.com/nda/) · [Browse my portfolio](https://ingridkao.com/)
 
 At Lawsnote, a legal AI startup, I translated an enterprise client's NDA standards into rules engineers built into an AI contract-review product. As sole in-house counsel at a construction contractor, I built the review and approval process for about 50 contracts a month and followed signed agreements through acceptance and payment.
 
 Eligible to apply for in-house counsel registration in New York, Arizona, Washington, and other U.S. jurisdictions.
 
-[Portfolio](https://ingridkao.com/) · [Six-page work samples (PDF)](docs/Ingrid_Kao_Work_Samples.pdf) · [LinkedIn](https://www.linkedin.com/in/ingrid-kao-1702aa26b/) · [Email](mailto:kuoingrid0118@gmail.com)
+[Six-page work samples (PDF)](docs/Ingrid_Kao_Work_Samples.pdf) · [LinkedIn](https://www.linkedin.com/in/ingrid-kao-1702aa26b/) · [Email](mailto:kuoingrid0118@gmail.com)
 
 ## Selected work
 
