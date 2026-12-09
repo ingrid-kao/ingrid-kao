@@ -1,7 +1,7 @@
 <a href="https://ingridkao.com/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Ingrid Kao 高英瑋律師, with her seal. A lawyer who asks how things actually work, with should struck through and actually written in. Taiwan-qualified attorney, 2020. UC Berkeley Master of Laws. Beside it, Exhibit A: five prints, one for each area of her work, with a Taiwan blue magpie on its corner." width="960">
+  <img src="assets/header-light.png" alt="Ingrid Kao 高英瑋律師, with her seal. A lawyer who asks how things actually work, with should struck through and actually written in. Commercial contracts, legal AI workflows, Ruletor, ingridkao.com. Beside it, Exhibit A, Section 4.2 Delivery: in a timely manner is struck through and replaced with within 30 days after the Effective Date, with a Taiwan blue magpie on its corner." width="960">
 </picture>
 </a>
 
