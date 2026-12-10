@@ -11,7 +11,7 @@
 
 [See how I turned three NDA clauses into review rules →](https://ingridkao.com/nda/) · [Browse my portfolio](https://ingridkao.com/)
 
-At Lawsnote, a legal AI startup, I translated an enterprise client's NDA standards into rules engineers built into an AI contract-review product. As sole in-house counsel at a construction contractor, I built the review and approval process for about 50 contracts a month and followed signed agreements through acceptance and payment.
+At a legal AI startup, I translated an enterprise client's NDA standards into rules engineers built into an AI contract-review product. As sole in-house counsel at a construction contractor, I built the review and approval process for about 50 contracts a month and followed signed agreements through acceptance and payment.
 
 Eligible to apply for in-house counsel registration in New York, Arizona, Washington, and other U.S. jurisdictions.
 
