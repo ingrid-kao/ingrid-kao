@@ -39,9 +39,9 @@ A cross-border technology license stalled over who would own future improvements
 
 ## Contract systems
 
-For an Ironclad client implementation, I worked on launch forms, templates and conditional approvals. My contract platform experience also includes DocuSign CLM.
+As in-house counsel, I evaluated Ironclad, working on launch forms, templates and conditional approvals. My contract platform experience also includes DocuSign CLM.
 
-[Read the Ironclad implementation case](https://ingridkao.com/samples/Ingrid_Kao_Ironclad_Implementation_Case.pdf)
+[Read the Ironclad evaluation (PDF)](https://ingridkao.com/samples/Ingrid_Kao_Ironclad_Implementation_Case.pdf)
 
 ## More about my work
 
