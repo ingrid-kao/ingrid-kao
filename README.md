@@ -13,7 +13,7 @@
 
 At a legal AI startup, I translated an enterprise client's NDA standards into rules engineers built into an AI contract-review product. As sole in-house counsel at a construction contractor, I built the review and approval process for about 50 contracts a month and followed signed agreements through acceptance and payment.
 
-Eligible to apply for in-house counsel registration in New York, Arizona, Washington, and other U.S. jurisdictions.
+Eligible to apply for in-house counsel registration in New York, Arizona, Washington, and other U.S. jurisdictions upon qualifying employment.
 
 [Six-page work samples (PDF)](docs/Ingrid_Kao_Work_Samples.pdf) · [LinkedIn](https://www.linkedin.com/in/ingrid-kao-1702aa26b/) · [Email](mailto:kuoingrid0118@gmail.com)
 
