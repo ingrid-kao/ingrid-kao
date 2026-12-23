@@ -35,7 +35,7 @@ At Lawsnote, I validated a migration of more than 10,000 contract records. A sep
 
 A cross-border technology license stalled over who would own future improvements. I separated ownership from the rights each party needed to use the technology, and both parties signed.
 
-[Read the five anonymized case studies (PDF)](docs/Selected_Case_Studies.pdf)
+[Read the five anonymized matters in English and Chinese (PDF)](docs/Selected_Case_Studies.pdf)
 
 ## Contract systems
 

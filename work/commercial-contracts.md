@@ -2,30 +2,48 @@
 
 # Commercial contract judgment
 
-## Who owns the next improvement?
+## Ownership and use of future improvements
 
-My client was the licensee in a cross-border deal for an exclusive patent and technology license covering a battery management system. The licensor wanted to own all future improvements. My client planned to do its own R&D and wanted to keep the rights to its work.
+*Patent and technology license*
 
-I separated ownership of the improvements from the rights each side needed to use them. We also agreed that my client could sublicense the technology to its affiliates and manufacturing partners. Under the agreement, the second installment was due only after written confirmation that the technology transfer was complete.
+My client sought an exclusive cross-border license to patents and technology for a battery management system. The licensor sought ownership of all future improvements. My client wanted to retain rights to its own research results.
 
-**Outcome:** both parties signed.
+I separated ownership of the improvements from each party's right to use them. The agreement allowed my client to sublicense the technology to affiliates and manufacturing partners. The second installment became due only upon written confirmation that the technology transfer was complete.
 
-## Cloud services: align the cap with the remedy
+**Outcome:** Both parties signed the agreement.
 
-I identified a general liability cap that could undermine a separately stated confidentiality remedy. My redline proposed excluding that remedy from the cap and broadening the trigger from disclosure to breach of the confidentiality obligations.
+## Liability limits and remedies for breach of confidentiality
 
-**Outcome:** the signed agreement raised the liability cap. The proposed positions and the confirmed signed result are distinct.
+*Cloud services agreement*
 
-## Equipment procurement: connect acceptance and payment
+The general liability cap could limit a separate confidentiality remedy. My redline proposed excluding that remedy from the cap and extending it from disclosure of confidential information to any breach of the confidentiality obligations. I also reviewed the incident response provisions. The signed agreement included repair commitments and service credits.
 
-I built a contract-by-contract record of delivery, acceptance evidence and payment milestones. The technical acceptance requirements included a 95% operating rate. I connected the record with the applicable cure and termination provisions and drafted default and termination notices.
+**Outcome:** The signed agreement raised the liability cap.
 
-**Delivered:** the procurement tracker and the notices, with the clause, date, evidence and next action kept together.
+## Equipment acceptance and contractual remedies
 
-## Transaction execution and data permission
+*Equipment procurement*
 
-I wrote a 17-step Taiwan corporate-division plan and a 12-stage cross-border acquisition plan. Both transactions closed. At Lawsnote, a legal AI startup, I worked on the Ministry of Justice permission for the AI product's legal-data source; the permission was obtained.
+For each contract, I tracked scheduled and actual delivery, acceptance evidence, deposits and amounts due at delivery and acceptance. The technical criteria included a 95% operating rate. When delivery or performance fell short, I linked the record to the applicable cure and termination provisions. Each entry identified the clause, date, evidence and next action.
 
-[Read the five anonymized case studies](../docs/Selected_Case_Studies.pdf) · [Read the Work Samples](../docs/Ingrid_Kao_Work_Samples.pdf)
+**Outcome:** Prepared the procurement tracker and drafted the default and termination notices.
+
+## Closing requirements for a corporate division and a share acquisition
+
+*Corporate division / Cross-border acquisition*
+
+For a corporate division in Taiwan, I wrote a 17-step plan, sequenced resolutions, filings and registrations, and checked the transaction figures. My later 12-stage plan for a cross-border share acquisition covered overseas counsel, due diligence, payment arrangements, share transfers and handover. Both plans identified the prerequisites and responsible person for each step.
+
+**Outcome:** Both transactions closed.
+
+## Permission to use government legal data in an AI product
+
+*Government data / Legal technology*
+
+At Lawsnote, I worked on obtaining permission to use Taiwan's Ministry of Justice legal database as a source for an AI product. I treated access to the database and permission to use the data in a product as separate questions. The proposed scope reflected the intended use and the implementation boundaries discussed with engineers.
+
+**Outcome:** The Ministry of Justice approved use of its legal database as a data source for the AI product.
+
+[Read the five anonymized matters in English and Chinese (PDF)](../docs/Selected_Case_Studies.pdf) · [Read the Work Samples](../docs/Ingrid_Kao_Work_Samples.pdf)
 
 Client identities and monetary terms are withheld. The case summaries describe my professional work; sample clauses and operational datasets are identified separately.
