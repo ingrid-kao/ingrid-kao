@@ -27,7 +27,7 @@ A fictional NDA accepts unlimited liability in one section and tells the reviewe
 
 ### [Contract operations and data quality](work/contract-operations.md)
 
-At Lawsnote, I validated a migration of more than 10,000 contract records. A separate eight-record example shows why matching the total is only the first check: five records needed correction, including two that had been given the same destination ID.
+At a legal AI startup, I validated a migration of more than 10,000 contract records. A separate eight-record example shows why matching the total is only the first check: five records needed correction, including two that had been given the same destination ID.
 
 [Compare the two migration reports](https://ingridkao.com/lab/05_solution_delivery/)
 
