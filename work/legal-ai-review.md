@@ -46,4 +46,6 @@ The package also includes a pinned SALI crosswalk for 15 rule types and all 16 h
 
 ## Controlled API study
 
-The [source repository](https://github.com/ingrid-kao/legal-workflow-lab) includes a separate runner for 45 individually logged API requests. The protocol and offline tests are prepared; live API execution and performance results are not yet included. This is distinct from the completed agent-batch reviews above.
+The [downloadable Lab](../docs/Legal_Review_Lab.zip) includes the [controlled study protocol](https://github.com/ingrid-kao/legal-workflow-lab/blob/main/01_ai_review/API_Study_Guide.md). After extraction, run `python3 scripts/test_api_study.py` from the Lab folder to check the reporting workflow offline. The tests use simulated responses. No live API performance results are included.
+
+When forwarding a report, use the file whose name identifies the dataset, run count and source. `MOCK` marks an offline simulation. `UNVERIFIED` means the source was not recorded. Neither establishes model performance. The agent-batch reviews above are a separate evaluation.
