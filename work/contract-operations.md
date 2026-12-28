@@ -22,7 +22,11 @@ The four exception types are a missing owner, a destination-ID collision, an imp
 - [Walk through the migration decision](https://ingridkao.com/lab/05_solution_delivery/).
 - [Inspect the flawed-batch report](evidence/migration-flawed.json).
 - [Inspect the corrected-batch report](evidence/migration-corrected.json).
-- [Download the contract operations tracker](../docs/Contract_Operations_Tracker.xlsx).
+- [Download the contract operations tracker (Excel)](../docs/Contract_Operations_Tracker.xlsx) or [read the workbook guide](https://ingridkao.com/lab/02_legal_ops/readme.html#explore-the-tracker).
+
+**Payment exceptions and acceptance holds**
+
+On the Obligations sheet, enter both the invoice amount and the amount paid. If the payment row leaves the acceptance requirement blank, the status reads **Confirm acceptance requirement** even if the evidence is marked Verified. If acceptance is required and funds have been paid without verified evidence, the status reads **Paid exception review**.
 
 ## Review and knowledge gates
 
